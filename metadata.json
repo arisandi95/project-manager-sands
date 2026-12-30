@@ -1,0 +1,6 @@
+{
+  "name": "Project Manager Sands",
+  "description": "Aplikasi pengelolaan proyek website dan aplikasi, masa aktif domain, server, SSL, catatan Markdown, serta pengingat otomatis Google Calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
