@@ -43,6 +43,8 @@ import { RenewAssetModal } from './components/RenewAssetModal';
 import { NoteEditor } from './components/NoteEditor';
 import { ConfirmDialog } from './components/ConfirmDialog';
 import { ToastContainer, type ToastMessage } from './components/Toast';
+import { PWAInstallButton } from './components/PWAInstallButton';
+import { OfflineBanner } from './components/OfflineBanner';
 import { Dashboard } from './pages/Dashboard';
 import { Projects } from './pages/Projects';
 import { ProjectDetail } from './pages/ProjectDetail';
@@ -616,6 +618,7 @@ export default function App() {
         </nav>
 
         <div className="space-y-1 border-t border-slate-100 p-3 dark:border-slate-800">
+          <PWAInstallButton variant="sidebar" />
           <button
             type="button"
             onClick={toggleTheme}
@@ -667,6 +670,7 @@ export default function App() {
         </button>
 
         <div className="flex shrink-0 items-center">
+          <PWAInstallButton variant="icon" />
           <button
             type="button"
             onClick={toggleTheme}
@@ -931,6 +935,7 @@ export default function App() {
       />
 
       <ToastContainer toasts={toasts} onDismiss={dismissToast} />
+      <OfflineBanner />
     </div>
   );
 }
